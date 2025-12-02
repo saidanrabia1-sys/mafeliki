@@ -13,13 +13,15 @@
     <nav>
         <ul>
             <li><a href=""></a> MAFELIKI </li>
-        </ul>
+            <br>
+            <li><a href="#contact"> CONTACT</a>
+</li>
     </nav>
     <br><br>
 
     <a href="https://www.facebook.com/TropicalConceptMayotte/?locale=fr_FR">facebook</a>
     <br><br>
-
+    
     <table>
     
     <tr>
@@ -84,74 +86,78 @@
     </section>
 
           <!--je rédige la structure du formulaire d'inscriti -->
-    <form> <!--Début de formulaire-->
+    <form id="contact"> <!--Début de formulaire-->
 
         <div>
           <label  for="prenom"> Prénom: </label>
           <input type="text" name="prenom" id="prenom">
           <label for="name"> Nom: </label> 
           <input type="text" name="nom" id="nom">
-          </div>
+        </div>
         
-          <br><br>
-         
+        <br><br>
+        <div>
           <label> tel: </label>
           <input type="tel" name="tel"> 
           
           <label for="village"> village: </label>
           <input type="text" name="village" id="village">
-          </div>
+        </div>
            
         
           <br><br>
-          <div>
+        <div>
           <label> Genre: </label>
           <label for="sexfeminin">F</label>
           <input type="radio" name="sex" id="sexfeminin">
           <label for="sexmasculin">M</label>
           <input type="radio" name="sex" id="sexmasculin">
-          </div>
+        </div>
         
         
           <br><br>
-          <div>
+        <div>
           <label> fruits,legumes: </label>
-          </div>
+        </div>
           <br>
 
-          <div>
+        <div>
           <label for="papaye"> papaye </label>
           <input type="checkbox" name="papaye" id="papaye">
-          </div>
+        </div>
           <br>
-          <div>
+        <div>
           <label for="chou">chou</label>
           <input type="checkbox" name="chou" id="chou">
-          </div>
+        </div>
           <br>
-          <div>
+        <div>
           <label for="salade"> salade </label>
           <input type="checkbox" name="salade" id="salade">
-          </div>
+        </div>
         
         
           <br><br>
-          <div>
+        <div>
           <label for="email"> Email: </label>
           <input type="email" name="email" id="email">
-          </div>
+        </div>
 
           <br><br>
 
           <label for="commentaire">Votre commentaire :</label>
-          <br>
+        <br>
           <textarea id="commentaire" placeholder="Écrivez votre message ici..."></textarea>
           <br><br>
 
-          <div>
+        <div>
           <input type="submit" value="Envoyer">
-          </div>
+        </div>
           <br><br>
+        <!--Fin de formulaire -->
+
+          
+
 
 
     </form> 
